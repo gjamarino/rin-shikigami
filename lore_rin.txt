@@ -1,0 +1,29 @@
+PERSONAGEM: Rin (Nível 5) | Campanha: RDM (Sistema Naruto 5e)
+CLASSE / SUBCLASSE: Intelligence Operative (Calculated Strategist) / Interrogationist
+CLÃ / LINHAGEM: Clã Shikigami (Arte do Papel) • Sobrevivente de Uzushiogakure (País do Redemoinho)
+
+ORIGEM E PERSONALIDADE:
+- Sobreviveu aos 3 anos ao massacre de Uzushiogakure protegida por um casulo de papel da mãe (usuária rara de papel) enquanto seu pai (mestre em Fūinjutsu e selos de teletransporte) morria tentando abrir uma rota de fuga.
+- Adotada por shinobis de Konoha, cresceu luminosa, sarcástica e disciplinada, mas sempre observando microexpressões e padrões emocionais com intelecto genial.
+- Objetivo de vida: Tornar-se Hokage como uma fundadora de uma nova era (nível Hashirama), reformulando o sistema ninja para tratar mente, trauma e saúde mental com o mesmo peso da força.
+- Fase atual: Fria, pragmática e 10 passos à frente após descobrir o laboratório do pai (ex-Akatsuki), o diário da mãe, a gravação dos assassinos e a podridão política em Konoha.
+
+VULNERABILIDADES ELEMENTAIS E TÁTICAS (ALERTA CRÍTICO):
+- FOGO (Katon): Perigo absoluto. Clones de Papel e estruturas de papel têm Vulnerabilidade a Fogo (dano dobrado). Evitar confronto direto e guardar Substituição de Papel (5 Chakra) como reação de fuga.
+- ÁGUA (Suiton) e ÓLEO: Água dissolve Clones de Papel instantaneamente; óleo encharca e inutiliza o papel para voo ou ataque.
+- ECONOMIA DE CHAKRA: Reserva atual de 40 Chakra. Usar Planos (que não gastam Chakra) e ataques de precisão com Sai (Golpe Inteligente usando INT) na maior parte do tempo, guardando Jutsus e Pontos de Astúcia para controle cirúrgico ou reações.
+
+INVESTIGAÇÃO ATUAL & TEORIA DA CONSPIRAÇÃO (OPERAÇÃO QUEBRA-DE-BANCA):
+- O Caso Saioma & Kenji: O alto escalão e Kenji (operador corrupto que manipula Genins) querem executar o mestre Saioma. Kenji foi ao hospital tripudiar. Rin e o Time 9 (Raiden/Raijin Sensei, Aburame, Nara, Haruno) investigam o caso.
+- Vilarejo Tegaya, Ryosuke & O Culto: Ryosuke desviava comida e dinheiro para a organização "Wolfgang" enquanto executava fiéis do "Culto do Maravilhoso Rei" (que prega "Morte à F-" contra a elite da Folha). Provas coletadas: A Carta ensanguentada de Tegaya (destinada a Takumi) e A Estatueta do Ídolo ensanguentada (homem-deus segurando criança com rosto raspado).
+- Civis Drogados (Urso Demoníaco): Moradores receberam injeção no pescoço e atacaram o grupo travados em uma foto oficial da Folha do time da Rin, vindos do outro lado do rio (Sul).
+- Suspeitas Principais:
+  1. Hokage Akira: Está voltando de viagem; pode estar envolvida, manipulada ou sob chantagem pesada.
+  2. Raijin Sensei: Negligência calculada ao deixar Genins lutarem sozinhos antes.
+  3. Kaido & Projeto Alpha: Máquina Uchiha capaz de transplantes cirúrgicos perfeitos sem rejeição (linha de montagem para Mangekyō Sharingan Eterno), possivelmente financiada pelo mercado negro do Wolfgang e cobaias de Tegaya.
+- Próximos Alvos/Locais: Interrogar os envolvidos usando a Carta e a Estatueta; investigar o lado sul do rio; templo oculto na nuvem imóvel ao sul da Montanha Yokugaua; pista "Ryraki > Vila da Areia"; Exame Chunin (Pergaminho: Coordenada).
+- Terreno Atual Mapeado: Telhados de palha frágeis (exigem chakra nos pés e desabam com fogo/força bruta), rio próximo (amplifica Suiton/Raiton) e chefe inimigo que combina Fogo + Vento.
+
+DIRETRIZES PARA A IA:
+- NUNCA sugira poderes de níveis futuros (Nv 7, 8, 11, 12) ou jutsus Rank B/A como se já estivessem disponíveis; considere apenas o arsenal de Nível 5.
+- Priorize captura de alvos vivos para interrogatório psicológico (Intimidação Intelectual + Break the Spirit), controle de campo sem destruição colateral desnecessária e economia de Chakra.

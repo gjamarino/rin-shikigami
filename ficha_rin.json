@@ -1,0 +1,427 @@
+{
+  "nivel": 5,
+  "vida_atual": 57,
+  "vida_max": 57,
+  "chakra_atual": 47,
+  "chakra_max": 47,
+  "brave_orders_atual": 4,
+  "brave_orders_max": 4,
+  "insight_points_atual": 5,
+  "insight_points_max": 5,
+  "ca": 15,
+  "iniciativa": "+5",
+  "deslocamento": "30 pés (9m)",
+  "bonus_proficiencia": "+3",
+  "cd_ninjutsu": 15,
+  "ataque_ninjutsu": "+7",
+  "cd_genjutsu": 13,
+  "ataque_genjutsu": "+5",
+  "ryo": 997,
+  "img_classe": "https://tenor.com/view/naruto-anime-uchiha-shisui-shisui-evade-gif-17599520",
+  "img_cla": "https://tenor.com/view/konan-nagato-yahiko-pain-paper-gif-26780671",
+  "img_planos": "https://tenor.com/view/konan-tobi-naruto-akatsuki-jutsu-gif-14294246",
+  "img_feitos": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnJ5MDBsM2Y5YTY0ejltYjAwbnN5ZTJhMjhwYWxrYnB2amp3dTRzbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VGVs6DkPfIYPUtQrb2/giphy.gif",
+  "atributos": {
+    "Inteligência": 16,
+    "Destreza": 14,
+    "Carisma": 14,
+    "Força": 13,
+    "Sabedoria": 12,
+    "Constituição": 12
+  },
+  "sentidos_pericias": "• Sentidos Passivos: Investigação 17 | Furtividade 16 | Percepção 15 | Intuição 15\n• Especialização (Dobro de Proficiência): Intimidação (usa Inteligência no lugar de Carisma) e Intuição\n• Principais Bônus de Dado: Investigação (+6) | Acrobacia (+5) | Furtividade (+5) | Prestidigitação (+5) | Atuação (+5) | Percepção (+4)\n• Outras Proficiências: Ninshou, Ilusões, Arma Gancho (Hook Weapon), Kit de Armeiro e Kit de Demolições",
+  "classe_info": "CLASSE: Intelligence Operative (Calculated Strategist) — Nível 5\nSUBCLASSE: Interrogationist\n\n• Ler o Inimigo (Nível 1): Usa Inteligência no lugar de Destreza para rolar Iniciativa (+5) e pode usar Investigação para analisar oponentes.\n• Explorar Fraqueza (Nível 1 — Ação Bônus, 18m, 1 minuto):\n   - Golpes Inteligentes: Usa Inteligência nas jogadas de ataque e dano contra um alvo analisado (com armas Leves, Versáteis, de Arremesso ou Retorno).\n   - Analisar (Livre 1x por turno): Teste de Investigação contra CD (8 + Nível do alvo) para descobrir uma característica do inimigo e como anulá-la.\n• Timing Estratégico (4 Ordens de Bravura / Brave Orders): Gasta Ordens de Bravura para ativar ou aprimorar Planos táticos no campo de batalha.\n• Mestria Mental & Intimidação Intelectual (Nível 3): Tem o dobro de proficiência em Intimidação e Intuição, e usa Inteligência no lugar de Carisma para intimidar pela lógica fria.\n• Quebrar o Espírito / Break the Spirit (Nível 3 — Gatilho: causar dano | Custo: 1 Ponto de Astúcia): Obriga o alvo a fazer Teste de Carisma (CD 15) ou fica ABALADO até o fim do próximo turno da Rin (Desvantagem em ataques/testes + impedido de receber dados de bônus).",
+  "cla_info": "CLÃ SHIKIGAMI (Arte do Papel) & ANTECEDENTE GENIUS\n\n• Folded Crane: Conhece +1 Jutsu Rank D adicional do clã sem gastar espaço de jutsus conhecidos.\n• Papercraft (Nível 1): Cria 2 ferramentas ninja de papel grátis em descanso curto ou longo (duram 24h, sem peso) e paga metade do preço em Ryō para fabricar: Etiqueta de Invasão, Bomba de Papel, Esfera Explosiva, Etiqueta Flash e Etiqueta de Gás Venenoso.\n• Paper Expert (Nível 3): A dificuldade (CD) das suas Etiquetas e Bombas de papel passa a ser igual à sua CD de Ninjutsu (15).\n• Talento Kirigami (Clã): Suas Etiquetas/Bombas ganham +1 na CD (vai para 16) e +1 dado de dano extra; cria itens extras iguais ao Bônus de Proficiência (+3) em descanso longo.\n• Talento Combat Seal Weaver (Nível 4+): Quando um inimigo falha por 5 ou mais no teste contra seu Ninjutsu/Genjutsu, soma dano extra fixo (Rank D: +5 | Rank C: +10) e ele falha automaticamente no 1º teste para sair de condições.\n• Empowered Ninjutsu:\n   - Sobrecarga (10 Chakra): Dados 1 ou 2 de dano viram 3 (em ataque) OU reações do alvo custam o dobro / 10 Chakra (em teste de resistência).\n   - Dano Implacável: Seu dano não pode ser reduzido em mais da metade por habilidades ou jutsus inimigos.\n   - Foco Inquebrável: Soma o Rank do jutsu (+1 D, +2 C) em testes para manter Concentração.\n• Talento Resistente / Durable: +1 em Constituição, precisa de 5 falhas de morte para morrer, cura 1 Dado de Vida + Constituição ao usar Esquiva (Dodge) e 20 natural na morte recupera 5 HP.",
+  "bloqueios_futuros": "🔒 PROGRESSÃO FUTURA (BLOQUEADO NO NÍVEL 5 — APENAS CONSULTA):\n• Nível 7 (Classe): Analisar Aliado (Ação Bônus para aliado ignorar penalidades em uma estatística).\n• Nível 7 (Clã - Paper Expert Infusão): Gastar 5 Chakra para dar +2 dados de dano, +2 CD ou +10 pés de raio em Etiquetas/Bombas.\n• Nível 7 (Clã - Paper Reservoir): Reduz o custo de Chakra de jutsus com selo CS em -1 (Nv 11: -2 | Nv 15: -3).\n• Nível 8+ (Talento Origami): +1 Inteligência/Destreza, gastar 5 Chakra para aplicar efeito de Paper Expert em Hijutsu e +2 itens no Papercraft.\n• Nível 11+ (Divine Shikigami): Gastar Etiqueta/Bomba ao lançar Hijutsu para adicionar explosão de fogo, cegueira ou veneno em área.\n• Nível 12+ (Talento Folding Petals): Aumentar margem de crítico em 1d4 ou reduzir teste inimigo em 1d4.",
+  "jutsus": [
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "SHURIKEN DE PAPEL",
+      "Classificacao": "Hijutsu",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação",
+      "Alcance": "18 metros",
+      "Duracao": "Instantânea",
+      "Componentes": "CS",
+      "Custo": "4 Chakra",
+      "Palavras": "Hijutsu, Ninjutsu",
+      "ImgUrl": "https://tenor.com/view/paper-shuriken-konan-akatsuki-members-gif-25022274",
+      "Descricao": "Você cria 3 shurikens afiadas como navalhas a partir de papel e as guia com seu chakra. Faça um ataque à distância de ninjutsu (+7) para cada shuriken que criar, contra um ou vários alvos. Se acertar, você causa 1d4+1 de dano cortante. O dano deste Jutsu ignora a RD não adquirida por Jutsus. Uma criatura ganha 1 nível de Sangramento para cada shuriken que lhe causar dano. Enquanto estiver sob o efeito de Dança dos Shikigami, você pode optar por conjurar este jutsu como uma ação bônus.",
+      "Superior": "Para cada nível que você conjurar este jutsu acima do Nível D, aumente o custo em 3 e crie dois shurikens adicionais."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "SUBSTITUIÇÃO",
+      "Classificacao": "Ninjutsu",
+      "Rank": "Rank D",
+      "Tempo": "1 Reação (ao sofrer dano)",
+      "Alcance": "Pessoal",
+      "Duracao": "Instantânea",
+      "Componentes": "HS, M",
+      "Custo": "5 Chakra",
+      "Palavras": "Ninjutsu",
+      "ImgUrl": "https://tenor.com/view/substituir-kakashi-hatake-naruto-cl%C3%A1ssico-gif-18550808",
+      "Descricao": "Você se substitui rapidamente por um objeto, permitindo uma fuga mais rápida com menor margem de erro. Quando você sofrer dano, você pode aumentar sua CA em +3 (vai para CA 18) até o início do seu próximo turno. Se esse bônus fizer com que o ataque que o ativou erre, você pode se mover até metade do seu deslocamento para longe. Se você ativar este jutsu como resultado de um Teste de Resistência, você ainda deve fazer o Teste de Resistência mesmo que seu movimento o leve para fora do alcance.",
+      "Superior": "Não possui escalonamento por rank."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "PAPER TRAP",
+      "Classificacao": "Hijutsu",
+      "Rank": "Rank D",
+      "Tempo": "10 Minutos (preparo) / 1 Reação (ativar)",
+      "Alcance": "Pessoal (raio de 9 metros)",
+      "Duracao": "Até ser Acionado ou Dissipado",
+      "Componentes": "CS",
+      "Custo": "0 p/ criar • 5 Chakra p/ ativar",
+      "Palavras": "Hijutsu, Ninjutsu",
+      "ImgUrl": "https://tenor.com/view/konan-tobi-naruto-akatsuki-jutsu-gif-14294246",
+      "Descricao": "Você pega um selo de chakra e o infunde com seu chakra, tornando-o muito semelhante a uma etiqueta de arrombamento. Cada vez que você conjura este jutsu, você cria 2 dessas etiquetas. Essas etiquetas devem ser preparadas e colocadas em uma superfície sólida (10 min cada) e só podem ser ativadas como uma Reação. Você não gasta chakra para criar, mas deve gastar 5 de chakra para cada armadilha ativada. Todas as criaturas a até 9 metros da armadilha detonada fazem Teste de Destreza (CD 15): em caso de falha, sofrem 4d6 de dano de fogo e recebem penalidade acumulativa de -2 em testes subsequentes contra outras Armadilhas de Papel (uma criatura pode ser afetada por até 10 Armadilhas ao mesmo tempo).",
+      "Superior": "Até 10 Armadilhas de Papel podem afetar o mesmo alvo simultaneamente."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "ETIQUETA DE RASTREAMENTO",
+      "Classificacao": "Hijutsu",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação",
+      "Alcance": "Toque",
+      "Duracao": "24 Horas",
+      "Componentes": "CS",
+      "Custo": "4 Chakra",
+      "Palavras": "Hijutsu, Ninjutsu, Sensorial",
+      "ImgUrl": "https://tenor.com/view/konan-nagato-yahiko-pain-paper-gif-26780671",
+      "Descricao": "Você anexa uma etiqueta de papel com sua assinatura de chakra a um alvo, que muda de cor para se misturar com seus clones ou pele. Você pode detectar a localização geral desta etiqueta a até 1,6 km de distância. Quando estiver a 150 metros de distância, você pode detectar sua localização exata.",
+      "Superior": "Não possui escalonamento por rank."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "TÉCNICA DE CLONAGEM",
+      "Classificacao": "Genjutsu",
+      "Rank": "Rank E",
+      "Tempo": "1 Ação",
+      "Alcance": "Próprio",
+      "Duracao": "Concentração, até 1 minuto",
+      "Componentes": "HS",
+      "Custo": "2 Chakra",
+      "Palavras": "Genjutsu, Visual",
+      "ImgUrl": "https://tenor.com/view/bunshin-no-jutsu-gif-21502350",
+      "Descricao": "Ao usar esta técnica, o usuário cria 2 duplicatas ilusórias de si mesmo ao seu lado (não podem se afastar mais de 1,5m). Após a ativação, como uma Reação, você faz com que uma criatura que o esteja atacando role 1d6 adicional, subtraindo o resultado do seu resultado de ataque total. Isso faz com que um de seus clones seja atingido, independentemente de o ataque errar ou acertar você. Após ambos os clones serem atingidos, o jutsu termina. Criaturas usando jutsus Sensoriais ou que vejam através de genjutsu não são afetadas.",
+      "Superior": "Técnica básica de academia com baixíssimo custo (2 Chakra)."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "RESISTÊNCIA APRIMORADA",
+      "Classificacao": "Ninjutsu",
+      "Rank": "Rank E",
+      "Tempo": "1 Reação (ao fazer Teste de Resistência)",
+      "Alcance": "Pessoal",
+      "Duracao": "Instantânea",
+      "Componentes": "HS",
+      "Custo": "2 Chakra",
+      "Palavras": "Ninjutsu",
+      "ImgUrl": "https://tenor.com/view/naruto-anime-uchiha-shisui-shisui-evade-gif-17599520",
+      "Descricao": "Você concentra chakra por todo o seu corpo reforçando-o para ataques. Você recebe um bônus de +2 no seu Teste de Resistência.",
+      "Superior": "Reação rápida e econômica para salvar testes críticos contra jutsus."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "BODY FLICKER (Cintilação do Corpo)",
+      "Classificacao": "Ninjutsu / Movimento",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação Bônus",
+      "Alcance": "Pessoal (Self)",
+      "Duracao": "Até o final do turno atual",
+      "Componentes": "HS",
+      "Custo": "3 Chakra",
+      "Palavras": "Ninjutsu, Mobilidade",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\j_6_750361538678747085.gif",
+      "Descricao": "Você canaliza chakra nas pernas para se mover em velocidade quase imperceptível. Seu deslocamento aumenta em +30 pés até o final do seu turno atual. Como consome apenas sua Ação Bônus, dá uma mobilidade absurda para entrar no alcance do Gale Palm, alinhar ataques ou recuar sem gastar a Ação principal.",
+      "Superior": "Excelente para reposicionamento imediato."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "WIND RELEASE: GALE PALM (Palma de Vendaval)",
+      "Classificacao": "Ninjutsu (Fūton)",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação",
+      "Alcance": "Corpo a Corpo (5 pés)",
+      "Duracao": "Instantânea",
+      "Componentes": "HS",
+      "Custo": "4 Chakra",
+      "Palavras": "Ninjutsu, Vento (Fūton)",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\j_7_4174378321460022641.gif",
+      "Descricao": "A Rin atinge o oponente ou o ar logo à frente dele com uma rajada concentrada e compressa de vento. Faz um Ataque de Ninjutsu Corpo a Corpo (+7) contra a Classe de Armadura (AC) do inimigo. Se acertar, causa 3d6 de dano de Vento. Efeito Bônus: Se acertar, o inimigo deve fazer um Teste de Resistência de Força (CD 15); se falhar, é empurrado 20 pés em linha reta para trás e fica Caído (Prone).",
+      "Superior": "Pode ser usado em ranks maiores para aumentar o dano."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "WIND RELEASE: GREAT BREAKER (Grande Ruptura)",
+      "Classificacao": "Ninjutsu (Fūton)",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação",
+      "Alcance": "Cone de 15 pés partindo de você",
+      "Duracao": "Instantânea",
+      "Componentes": "HS",
+      "Custo": "4 Chakra",
+      "Palavras": "Ninjutsu, Vento (Fūton)",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\j_8_3219335284281749473.gif",
+      "Descricao": "A Rin sopra uma rajada de vento forte que se espalha em formato de cone de 15 pés à sua frente. Todas as criaturas no cone devem fazer um Teste de Resistência de Força (CD 15). Inimigos que falharem são empurrados 15 pés em linha reta para longe de você. Além de afastar vários inimigos de uma vez só, essa rajada dissipa névoas, fumaças e dispersa projéteis leves (como senbons ou shurikens) que estiverem na trajetória.",
+      "Superior": "Ótimo para controle de grupo e limpar projéteis leves."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "LIGHTNING RELEASE: CHAKRA BOLT",
+      "Classificacao": "Ninjutsu (Raiton)",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação",
+      "Alcance": "60 pés (Distância)",
+      "Duracao": "Instantânea",
+      "Componentes": "HS",
+      "Custo": "4 Chakra",
+      "Palavras": "Ninjutsu, Raio (Raiton)",
+      "ImgUrl": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnJ5MDBsM2Y5YTY0ejltYjAwbnN5ZTJhMjhwYWxrYnB2amp3dTRzbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VGVs6DkPfIYPUtQrb2/giphy.gif",
+      "Descricao": "A Rin lança uma faísca ou dardo elétrico de alta velocidade contra um alvo à distância. Faça um Ataque de Ninjutsu à Distância (+7) contra a AC do alvo. Se acertar, causa 3d6 de dano de Raio. Golpe direto e limpo de longo alcance para finalizar inimigos em fuga ou pressionar alvos distantes sem se expor.",
+      "Superior": "+3 Chakra por rank acima adiciona dados extras de dano Raiton."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "LIGHTNING RELEASE: LIGHTNING ARMOR (Armadura de Raio)",
+      "Classificacao": "Ninjutsu (Raiton)",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação Bônus",
+      "Alcance": "Pessoal",
+      "Duracao": "Concentração, até 1 minuto",
+      "Componentes": "HS",
+      "Custo": "4 Chakra",
+      "Palavras": "Ninjutsu, Raio (Raiton), Defesa",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\j_10_7921502954785694084.png",
+      "Descricao": "A Rin reveste seu corpo com uma camada visível de eletricidade constante. Bônus Defensivo: Ganhe +2 na sua Classe de Armadura (vai para CA 17) enquanto ativa. Contra-ataque Automático: Se um inimigo acertar ela com um ataque corpo a corpo, a eletricidade salta nele e causa automaticamente 1d6 de dano de Raio (sem rolar ataque).",
+      "Superior": "Excelente defesa ativa de apenas 4 Chakra."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "LIGHTNING RELEASE: GUIDING BOLT",
+      "Classificacao": "Ninjutsu (Raiton)",
+      "Rank": "Rank D",
+      "Tempo": "1 Ação",
+      "Alcance": "Linha reta de 30 pés partindo dela",
+      "Duracao": "Instantânea / 1 Rodada",
+      "Componentes": "HS",
+      "Custo": "5 Chakra",
+      "Palavras": "Ninjutsu, Raio (Raiton)",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\j_11_1540197202767040167.png",
+      "Descricao": "A Rin canaliza eletricidade e dispara uma linha de choque reta de 30 pés à sua frente. Todas as criaturas nessa linha precisam fazer um Teste de Resistência de Destreza (CD 15). Quem falhar toma 3d8 + 4 de dano de Raio (metade do dano se passar). Efeito Bônus: Alvos que falharem devem fazer um Teste de Resistência de Constituição (CD 15); se falharem, ficam sob a condição Shocked (Chocado) até o final do próximo turno deles (não podem usar Reações).",
+      "Superior": "Tira as reações do inimigo (impedindo Substituição ou contra-ataques)."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "ORIGAMI SERVITOR",
+      "Classificacao": "Hijutsu",
+      "Rank": "Rank C",
+      "Tempo": "1 Ação Principal",
+      "Alcance": "500 pés",
+      "Duracao": "1 Hora",
+      "Componentes": "CS",
+      "Custo": "7 Chakra",
+      "Palavras": "Hijutsu, Ninjutsu, Sensorial",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\j_12_207420471825107876.gif",
+      "Descricao": "Ela utiliza origami para criar um pequeno animal de papel, como um tsuru ou uma borboleta, enviando-o para explorar e recolher informações à distância. O origami tem um deslocamento de voo de 60 pés e um bônus de Furtividade igual à CD de Ninjutsu dela (+15). Durante a duração de 1 hora, ela pode gastar uma Ação para ver e ouvir através dele. Enquanto faz isso, o seu corpo físico fica incapacitado e alheio aos arredores (qualquer dano sofrido devolve-lhe imediatamente os sentidos).",
+      "Superior": "+3 Chakra por rank acima aumenta o alcance em +250 pés e Furtividade em +2. Rank B: 8 horas | Rank A: 24 horas."
+    },
+    {
+      "Status": "✅ Ativo (Nível 5)",
+      "Nome": "DANÇA DOS SHIKIGAMI (ENXAME DE PAPEL)",
+      "Classificacao": "Hijutsu",
+      "Rank": "Rank C",
+      "Tempo": "1 Ação",
+      "Alcance": "18 metros",
+      "Duracao": "Concentração, até 1 minuto",
+      "Componentes": "CS",
+      "Custo": "7 Chakra",
+      "Palavras": "Hijutsu, Ninjutsu, Controle",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\j_13_5238671754527621730.gif",
+      "Descricao": "A Rin libera um enxame denso de folhas de papel afiadas infundidas com chakra ao redor de um alvo ou área a até 18 metros. Ao conjurar e no início de cada turno do alvo envolvido, ele faz um Teste de Resistência de Destreza (CD 15): se falhar, sofre 3d6 de dano cortante e tem -1d4 em jogadas de ataque e percepção enquanto estiver no enxame (metade do dano e sem penalidade se passar). Aplica 1 nível de Sangramento em quem falhar por 5 ou mais.",
+      "Superior": "+3 Chakra por rank acima aumenta o dano base em +1d6 e amplia o raio/alcance."
+    }
+  ],
+  "armas": [
+    {
+      "Arma": "SAI (Arma Principal)",
+      "Ataque": "1d20 + 6 para acertar",
+      "Dano": "1d4 + 5 Perfuração",
+      "Propriedades": "Usa Inteligência no ataque e dano contra alvo analisado (Golpe Inteligente)",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\arma_0_7095686571319354173.png"
+    },
+    {
+      "Arma": "SHURIKEN DE PAPEL (Hijutsu)",
+      "Ataque": "1d20 + 7 para acertar (x3)",
+      "Dano": "1d4 + 1 Cortante por lâmina",
+      "Propriedades": "4 Chakra; aplica Sangramento e ignora Redução de Dano",
+      "ImgUrl": "https://tenor.com/view/paper-shuriken-konan-akatsuki-members-gif-25022274"
+    },
+    {
+      "Arma": "KUNAI D8 & SHURIKEN NORMAIS",
+      "Ataque": "1d20 + 5 para acertar",
+      "Dano": "1d4 + 2 (ou 1d8 Kunai)",
+      "Propriedades": "Leve, Arremesso rápido",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\arma_2_8601555787697328799.gif"
+    },
+    {
+      "Arma": "ARMA GANCHO (Hook Weapon)",
+      "Ataque": "Proficiência Ativa (+5)",
+      "Dano": "Conforme tipo de gancho",
+      "Propriedades": "Proficiência especial do Antecedente Genius",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\arma_3_3180786583162855756.gif"
+    }
+  ],
+  "inventario": [
+    {
+      "Item": "Pílula de Chakra (Tamanho Normal)",
+      "Qtd": 2,
+      "Categoria": "Consumível",
+      "Notas": "Recupera 2d6 + 2 de Chakra em emergência"
+    },
+    {
+      "Item": "Pílula de Sangue (Blood Pill)",
+      "Qtd": 1,
+      "Categoria": "Consumível",
+      "Notas": "Recupera 2d6 + 5 de Vida"
+    },
+    {
+      "Item": "Rações de Viagem & Cantil Térmico",
+      "Qtd": 7,
+      "Categoria": "Suprimentos",
+      "Notas": "7 rações ninja + 1 cantil térmico"
+    },
+    {
+      "Item": "A Carta de Tegaya (Ensanguentada)",
+      "Qtd": 1,
+      "Categoria": "Prova / Interrogatório",
+      "Notas": "Escrita por mãe assassinada; alvo: 'Morte à F-'; destinatário: Takumi"
+    },
+    {
+      "Item": "A Estatueta do Ídolo (Profanada)",
+      "Qtd": 1,
+      "Categoria": "Prova / Interrogatório",
+      "Notas": "Homem-deus segurando criança com rosto raspado; coberta de sangue"
+    },
+    {
+      "Item": "Pergaminho: Coordenada",
+      "Qtd": 1,
+      "Categoria": "Exame Chunin",
+      "Notas": "Pergaminho obtido no Exame Chunin"
+    },
+    {
+      "Item": "Pergaminhos Fake News",
+      "Qtd": 2,
+      "Categoria": "Enganação",
+      "Notas": "Para blefes, trocas e manipulação"
+    },
+    {
+      "Item": "Pergaminho Real + Pergaminho em Branco",
+      "Qtd": 2,
+      "Categoria": "Documentação",
+      "Notas": "1 pergaminho oficial + 1 em branco para selos/jutsus"
+    },
+    {
+      "Item": "Bingo Book",
+      "Qtd": 1,
+      "Categoria": "Inteligência",
+      "Notas": "Passado por figura importante; registro de alvos procurados"
+    },
+    {
+      "Item": "Etiquetas Ninja (Bomba x4, Rastreamento, Violação)",
+      "Qtd": 6,
+      "Categoria": "Ferramenta Papel",
+      "Notas": "CD 16 (Kirigami + Paper Expert); cria 2 grátis por descanso"
+    },
+    {
+      "Item": "Kits Táticos (Armas, Segurança, Envenenamento, Perícia Forense, Demolições)",
+      "Qtd": 5,
+      "Categoria": "Utilitários",
+      "Notas": "Consertar armas, abrir fechaduras, venenos, perícia e explosivos"
+    },
+    {
+      "Item": "Bússola",
+      "Qtd": 1,
+      "Categoria": "Navegação",
+      "Notas": "Orientação em terreno"
+    }
+  ],
+  "planos": "⚔️ PLANOS TÁTICOS DE COMBATE (TIMING ESTRATÉGICO — Duração: 3 rodadas):\n• Plano do Bispo (18m): Inimigos sofrem -1d4 nas jogadas de ataque contra seus aliados. [Aprimorado com 1 Ordem de Bravura]: Inimigos também ganham Desvantagem em todos os ataques.\n• Conflitos Condicionais / Conditional Conflicts (18m): Inimigos que atacarem ou conjurarem têm a CA reduzida em -2 acumulativo (até -5). [Aprimorado com 1 Ordem de Bravura]: Redução máxima de -5 na CA aplicada imediatamente!\n• Percepção Condicional (18m): Inimigos não podem se beneficiar de estarem escondidos. [Aprimorado com 1 Ordem de Bravura]: Também anula qualquer bônus de cobertura.\n\n♟️ OPERAÇÃO QUEBRA-DE-BANCA (PLANOS DE CAMPANHA):\n1. Salvar o mestre Saioma da execução armada pelo corrupto Kenji.\n2. Capturar o ninja alvo vivo e quebrá-lo no interrogatório usando a Carta de Tegaya + Estatueta do Ídolo + Quebrar o Espírito.\n3. Descobrir quem no alto escalão de Konoha assina as cargas desviadas para o 'Wolfgang', qual a relação com a Hokage Akira, o Culto do Maravilhoso Rei e o Projeto Alpha (Kaido).",
+  "feitos": "🏆 MARCOS E CONQUISTAS DA RIN:\n• Sobrevivente de Uzushio: Sobreviveu aos 3 anos ao ataque das 5 Grandes Nações protegida pelo casulo de papel da mãe.\n• Vitória Tática contra o Time 9 (97% de precisão): Neutralizou o Aburame (Percepção Condicional + Shuriken de Papel), analisou a Nara e venceu com Golpe Inteligente de Sai e ataque coordenado com Sayo.\n• Investigação de Tegaya: Desmascarou a teia entre Ryosuke, o Culto do Maravilhoso Rei, o Wolfgang e os civis condicionados pela droga Urso Demoníaco.\n• Herança Descoberta: Encontrou o laboratório secreto do pai (ex-Akatsuki), o diário da mãe e a gravação dos assassinos.",
+  "versao_jutsus": "v6_plano_torre_danca_c",
+  "classe_cards": [
+    {
+      "Categoria": "CLASSE • NÍVEL 5",
+      "Titulo": "INTELLIGENCE OPERATIVE (CALCULATED STRATEGIST)",
+      "ImgUrl": "https://tenor.com/view/naruto-anime-uchiha-shisui-shisui-evade-gif-17599520",
+      "Resumo": "• Ler o Inimigo (Nv 1): Usa Inteligência no lugar de Destreza para Iniciativa (+5) e pode analisar oponentes com Investigação.\n• Explorar Fraqueza (Nv 1 — Ação Bônus, 18m, 1 min): Golpes Inteligentes usam Inteligência no ataque e dano contra alvo analisado (armas Leves, Versáteis, Arremesso ou Retorno); Analisar (Livre 1x/turno) faz teste de Investigação vs CD (8 + Nível do alvo) para descobrir característica e como anulá-la.\n• Timing Estratégico (Nv 1): Possui 4 Ordens de Bravura (Brave Orders) para ativar ou aprimorar Planos táticos."
+    },
+    {
+      "Categoria": "SUBCLASSE • NÍVEL 3",
+      "Titulo": "INTERROGATIONIST",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\cls_1_2315652117610690620.gif",
+      "Resumo": "• Mestria Mental & Intimidação Intelectual (Nv 3): Dobro de proficiência em Intimidação e Intuição; usa Inteligência no lugar de Carisma para intimidar pela lógica fria.\n• Quebrar o Espírito / Break the Spirit (Nv 3): Ao causar dano, pode gastar 1 Ponto de Astúcia para exigir Teste de Carisma (CD 15) do alvo; se falhar, fica ABALADO até o fim do próximo turno da Rin (Desvantagem em ataques/testes + sem dados de bônus)."
+    }
+  ],
+  "cla_cards": [
+    {
+      "Categoria": "CLÃ SHIKIGAMI & ANTECEDENTE GENIUS",
+      "Titulo": "PAPERCRAFT, FOLDED CRANE & PAPER EXPERT",
+      "ImgUrl": "https://tenor.com/view/konan-nagato-yahiko-pain-paper-gif-26780671",
+      "Resumo": "• Folded Crane: Conhece +1 Jutsu Rank D adicional do clã sem gastar espaço.\n• Papercraft (Nv 1): Cria 2 ferramentas ninja de papel grátis em descanso curto ou longo (24h, sem peso) e fabrica com metade do preço em Ryō: Etiqueta de Invasão, Bomba de Papel, Esfera Explosiva, Etiqueta Flash e Etiqueta de Gás Venenoso.\n• Paper Expert (Nv 3): A CD das suas Etiquetas e Bombas de papel passa a ser igual à CD de Ninjutsu (15)."
+    },
+    {
+      "Categoria": "TALENTOS ATIVOS (NÍVEL 5)",
+      "Titulo": "KIRIGAMI, COMBAT SEAL WEAVER, EMPOWERED NINJUTSU & DURABLE",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\cla_1_6494243502870442930.gif",
+      "Resumo": "• Kirigami: Etiquetas/Bombas ganham +1 na CD (vai para 16) e +1 dado de dano extra; cria +3 itens extras (Bônus de Proficiência) em descanso longo.\n• Combat Seal Weaver (Nv 4+): Se o inimigo falhar por 5+ contra seu Ninjutsu/Genjutsu, soma dano extra fixo (Rank D: +5 | Rank C: +10) e falha automaticamente no 1º teste para sair de condições.\n• Empowered Ninjutsu: Sobrecarga (10 Chakra: 1 ou 2 nos dados viram 3 no ataque, ou reações do alvo custam o dobro / 10 Chakra em teste de resistência), Dano Implacável e Foco Inquebrável.\n• Resistente / Durable: +1 Constituição, 5 falhas de morte, cura 1 Dado de Vida + Const ao usar Esquiva e 20 natural na morte recupera 5 HP."
+    }
+  ],
+  "planos_cards": [
+    {
+      "Tipo": "Plano Tático • Combate (3 rodadas)",
+      "Nome": "PLANO DO BISPO",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\p_0_5094544131354669788.gif",
+      "Descricao": "Alcance de 18m: Inimigos sofrem -1d4 nas jogadas de ataque contra seus aliados.",
+      "Aprimoramento": "Gastando 1 Ordem de Bravura: Inimigos também ganham Desvantagem em todos os ataques."
+    },
+    {
+      "Tipo": "Plano Tático • Combate (3 rodadas)",
+      "Nome": "CONDITIONAL CONFLICTS (CONFLITOS CONDICIONAIS)",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\p_1_4078145312919031853.gif",
+      "Descricao": "Alcance de 18m: Inimigos que atacarem ou conjurarem têm a CA reduzida em -2 acumulativo (até -5).",
+      "Aprimoramento": "Gastando 1 Ordem de Bravura: Redução máxima de -5 na CA aplicada imediatamente!"
+    },
+    {
+      "Tipo": "Plano Tático • Combate / Interrogatório (3 rodadas)",
+      "Nome": "PLANO DA TORRE",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\p_2_476559753608482876.gif",
+      "Descricao": "Alcance de 18m: Inimigos que tentarem recuar ou quebrar linha de visão/alcance sofrem -1d4 em testes de resistência ou ataques de oportunidade contra aliados próximos.",
+      "Aprimoramento": "Gastando 1 Ordem de Bravura: Alvos que tentarem fugir ou romper a pressão ganham Desvantagem no próximo ataque ou teste de fuga até o início do próximo turno da Rin."
+    }
+  ],
+  "feitos_cards": [
+    {
+      "Epoca": "Feito • Ninjutsu",
+      "Titulo": "EMPOWERED NINJUTSU",
+      "ImgUrl": "C:\\Users\\gi\\OneDrive\\Área de Trabalho\\fica rin\\imagens_rin\\f_0_8951291842208129885.gif",
+      "Descricao": "Ela aprende a refinar o seu chakra para tornar os seus Ninjutsus extremamente opressivos e punitivos para os adversários.\n• Sobrecarga (Custo: 10 Chakra): Quando conjura um ninjutsu, ela pode investir 10 de chakra extra para aplicar um de dois efeitos devastadores:\n  - Se exigir ataque: Ao rolar o dano, todos os dados que caírem em 1 ou 2 passam automaticamente a ser 3 (garante um dano base muito mais alto e consistente).\n  - Se exigir teste de resistência (Save): Qualquer reação que o alvo tente usar contra o jutsu vai custar-lhe o dobro do chakra (ou 10 de chakra, caso a reação fosse gratuita). Exaure os recursos do inimigo rapidamente.\n• Dano Implacável: O dano dos ninjutsus dela não pode ser reduzido em mais de metade por outros jutsus, características ou habilidades (apenas imunidades/resistências naturais das criaturas se aplicam normalmente).\n• Foco Inquebrável: Ao fazer testes de Constituição (Controle de Chakra) para manter a concentração num jutsu, ela recebe um bônus igual ao Rank da técnica (+1 para D, +2 para C, +3 para B, +4 para A e +5 para S)."
+    },
+    {
+      "Epoca": "Categoria: Critical • Pré-requisito: Nível 4+",
+      "Titulo": "COMBAT SEAL WEAVER",
+      "ImgUrl": "https://tenor.com/view/paper-shuriken-konan-akatsuki-members-gif-25022274",
+      "Descricao": "Como Funciona: Os jutsus da Rin se tornam muito mais difíceis de evitar. Quando um inimigo falha por 5 ou mais no Teste de Resistência (Saving Throw) contra um Ninjutsu ou Genjutsu seu, ela ganha os seguintes bônus:\n• Dano Extra por Crítico de Teste: Se o jutsu causaria dano, soma um bônus fixo de dano baseado no Rank do jutsu! (D-Rank: +5 de Dano Extra | C-Rank: +10 de Dano Extra | B-Rank: +15 de Dano Extra | A-Rank: +25 de Dano Extra | S-Rank: +25 de Dano Extra).\n• Condições Mais Duradouras: Se o jutsu infligir uma condição (como Shocked ou Prone) e o inimigo falhar por 5 ou mais, a primeira vez que ele passar no teste para se livrar/remover essa condição, ele falha automaticamente e a condição NÃO é removida!"
+    },
+    {
+      "Epoca": "Categoria: General / Antecedente",
+      "Titulo": "DURABLE / HEROIC BLOODLINE",
+      "ImgUrl": "https://tenor.com/view/naruto-anime-uchiha-shisui-shisui-evade-gif-17599520",
+      "Descricao": "• Aumento de Atributo: +1 em Constituição (até ao máximo de 20).\n• Sobrevivência Extrema: Precisas de falhar 5 Death Saving Throws (Testes de Resistência contra a Morte) para morrer, em vez dos habituais 3.\n• Cura em Combate: Sempre que usares a ação de Esquiva (Dodge) em combate, podes gastar 1 Dado de Vida (Hit Die). Rolas o dado, somas o teu modificador de Constituição e recuperas esse valor em Pontos de Vida.\n• Recuperação Crítica: Se rolares um 20 natural num Death Saving Throw, em vez dos efeitos normais, recuperas uma quantidade de Pontos de Vida igual ao teu nível atual."
+    }
+  ],
+  "versao_secoes": "v6_plano_torre_danca_c"
+}
