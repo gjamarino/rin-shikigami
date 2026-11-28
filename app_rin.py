@@ -15,7 +15,7 @@ from google.genai import types
 # =====================================================================
 # 1. CHAVES DE API (GOOGLE AI STUDIO + FALLBACK OPCIONAL)
 # =====================================================================
-API_KEY = os.getenv("GEMINI_API_KEY") or "AQ.Ab8RN6JRKmFvk6OaUleV-S6GfqurC9HeX6wDsac3LFw-Wstyew"
+API_KEY = os.getenv("GEMINI_API_KEY") or ""
 GROQ_API_KEY = os.getenv("GROQ_API_KEY") or ""  # Opcional: preencha se quiser fallback via Groq
 
 # =====================================================================
